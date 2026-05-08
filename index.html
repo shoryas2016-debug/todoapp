@@ -1,0 +1,53 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Left Pane -->
+    <div class="left-pane">
+
+      <h2>Tasks</h2>
+
+      <ul id="taskList"></ul>
+
+    </div>
+
+    <!-- Right Pane -->
+    <div class="right-pane">
+
+      <h2>Add Task</h2>
+
+      <form id="taskForm">
+
+        <input 
+          type="text" 
+          id="taskInput" 
+          placeholder="Enter task"
+          required
+        >
+
+        <textarea 
+          id="taskDescription"
+          placeholder="Enter description"
+          rows="5"
+        ></textarea>
+
+        <button type="submit">Add Task</button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <script src="todo.js"></script>
+</body>
+</html>
